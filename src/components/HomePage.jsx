@@ -24,10 +24,14 @@ const HomePage = ({ onStartGame, onStartFromChapter }) => {
       <div className="start-screen">
         {!showChapters && (
           <>
-            <div className="title-box">
-              <h1 className="main-title">{gameConfig.title}</h1>
+            <div className="title-group">
+              <div className="title-box">
+                <h1 className="main-title">{gameConfig.title}</h1>
+              </div>
+              <div className="title-box">
+                <h2 className="subtitle">{gameConfig.subtitle}</h2>
+              </div>
             </div>
-            <h2 className="subtitle">{gameConfig.subtitle}</h2>
             <button className="nes-btn is-primary" onClick={onStartGame}>
               Inizia l'avventura
             </button>
@@ -40,6 +44,16 @@ const HomePage = ({ onStartGame, onStartFromChapter }) => {
               </button>
             )}
             <ShareButton />
+            {gameConfig.landingPageUrl && (
+              <a
+                href={gameConfig.landingPageUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nes-btn is-warning landing-page-btn"
+              >
+                Visita il sito
+              </a>
+            )}
           </>
         )}
 
