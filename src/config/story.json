@@ -1,82 +1,3135 @@
 {
-  "title": "La Tua Avventura",
-  "subtitle": "Una storia interattiva",
-  "backgroundMusic": "",
-  "homeBackground": "",
+  "title": "Natale a casa Fratoni",
+  "subtitle": "",
+  "backgroundMusic": "/audio/jingle-bit-adventure.mp3",
+  "landingPageUrl": "https://ildev-devil.github.io/level_up/",
+  "homeBackground": {
+    "desktop": "/images/backgrounds/desktop/villaggio-alpino.png",
+    "mobile": "/images/backgrounds/mobile/villaggio-alpino.png"
+  },
+  "package": 3,
   "characters": {
-    "Narratore": {
-      "image": "",
-      "name": "Narratore"
+    "Lisa": {
+      "name": "Lisa",
+      "image": "/images/characters/lisa.png"
     },
-    "Protagonista": {
-      "image": "",
-      "name": "Protagonista"
+    "Giulia": {
+      "name": "Giulia",
+      "image": "/images/characters/giulia.png"
+    },
+    "Pina": {
+      "name": "Pina",
+      "image": "/images/characters/pina.png"
+    },
+    "Romeo": {
+      "name": "Romeo",
+      "image": "/images/characters/romeo.png"
+    },
+    "Atena": {
+      "name": "Atena",
+      "image": "/images/characters/atena.png"
+    },
+    "Bimby": {
+      "name": "Bimby",
+      "image": "/images/characters/bimby.png"
+    },
+    "Poliziotto": {
+      "name": "Poliziotto",
+      "image": "/images/characters/poliziotto.png"
+    },
+    "Lisa (narratrice)": {
+      "name": "Lisa (narratrice)",
+      "image": "/images/characters/lisa-narratrice.png"
+    },
+    "Giulia (narratrice)": {
+      "name": "Giulia (narratrice)",
+      "image": "/images/characters/giulia-narratrice.png"
+    }
+  },
+  "items": {
+    "decorazioni": {
+      "name": "Decorazioni",
+      "image": ""
+    },
+    "spezie": {
+      "name": "Spezie",
+      "image": ""
+    },
+    "marsupio": {
+      "name": "Il marsupio porta-Atena",
+      "image": ""
     }
   },
   "chapters": [
     {
       "id": 1,
-      "title": "Capitolo 1: L'Inizio",
-      "background": "",
+      "title": "Prologo: La magia del Natale",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/cucina-pixel-art.png",
+        "mobile": "/images/backgrounds/mobile/cucina-pixel-art.png"
+      },
       "dialogues": [
         {
           "id": 1,
-          "character": "Narratore",
-          "text": "Benvenuto in questa avventura grafica di esempio.",
+          "character": "Lisa (narratrice)",
+          "text": "Il Natale.",
           "type": "dialogue"
         },
         {
           "id": 2,
-          "character": "Protagonista",
-          "text": "Sostituisci questo file con la tua storia e i tuoi personaggi!",
+          "character": "Lisa (narratrice)",
+          "text": "Quel magico periodo dell'anno in cui le famiglie si riuniscono, si scambiano regali e trascorrono del tempo insieme.",
           "type": "dialogue"
         },
         {
           "id": 3,
-          "character": "Narratore",
-          "text": "Vuoi continuare l'avventura?",
+          "character": "Giulia (narratrice)",
+          "text": "E si mandano a fanculo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 4,
+          "character": "Lisa (narratrice)",
+          "text": "Giulia, abbiamo appena iniziato...",
+          "type": "dialogue"
+        },
+        {
+          "id": 5,
+          "character": "Giulia (narratrice)",
+          "text": "Scusa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 6,
+          "character": "Lisa (narratrice)",
+          "text": "Come dicevo...",
+          "type": "dialogue"
+        },
+        {
+          "id": 7,
+          "character": "Lisa (narratrice)",
+          "text": "Questa è la storia di una donna straordinaria.",
+          "type": "dialogue"
+        },
+        {
+          "id": 8,
+          "character": "Lisa (narratrice)",
+          "text": "Una donna capace di creare una coperta partendo da un gomitolo di lana.",
+          "type": "dialogue"
+        },
+        {
+          "id": 9,
+          "character": "Lisa (narratrice)",
+          "text": "Di gestire contemporaneamente una famiglia, una casa e la contabilità di sua figlia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 10,
+          "character": "Lisa (narratrice)",
+          "text": "Una donna dotata di una pazienza apparentemente infinita.",
+          "type": "dialogue"
+        },
+        {
+          "id": 11,
+          "character": "Giulia (narratrice)",
+          "text": "Apparentemente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 12,
+          "character": "Lisa (narratrice)",
+          "text": "Una donna conosciuta con molti nomi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 13,
+          "text": "*Rullo di tamburi*",
+          "type": "dialogue"
+        },
+        {
+          "id": 14,
+          "character": "Lisa (narratrice)",
+          "text": "- Pinuz",
+          "type": "dialogue"
+        },
+        {
+          "id": 15,
+          "character": "Giulia (narratrice)",
+          "text": "- Jessica",
+          "type": "dialogue"
+        },
+        {
+          "id": 16,
+          "character": "Lisa (narratrice)",
+          "text": "- Peppa",
+          "type": "dialogue"
+        },
+        {
+          "id": 17,
+          "character": "Giulia (narratrice)",
+          "text": "- Pig",
+          "type": "dialogue"
+        },
+        {
+          "id": 18,
+          "character": "Lisa (narratrice)",
+          "text": "Ma nei momenti più bui della storia dell'umanità, un nome su tutti incuteva terrore.",
+          "type": "dialogue"
+        },
+        {
+          "id": 19,
+          "text": "Pina la Sanguinaria",
+          "type": "banner",
+          "variant": "alert"
+        },
+        {
+          "id": 20,
+          "text": "24 dicembre - Ore 8:00.",
+          "type": "dialogue"
+        },
+        {
+          "character": "Lisa (narratrice)",
+          "text": "Era la mattina della Vigilia di Natale e nostra madre aveva deciso di compiere un gesto di puro altruismo.",
+          "type": "dialogue",
+          "id": 21
+        },
+        {
+          "id": 22,
+          "character": "Pina",
+          "text": "Quest'anno faccio i biscotti di Natale per tutti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 23,
+          "character": "Lisa (narratrice)",
+          "text": "Degli splendidi omini di pan di zenzero, speziati e decorati a mano, da regalare a tutti i parenti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 24,
+          "character": "Pina",
+          "text": "Ne faccio un sacchettino anche per quello stronzo del vicino della zia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 25,
+          "character": "Giulia (narratrice)",
+          "text": "Aaah lo spirito natalizio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 26,
+          "character": "Pina",
+          "text": "Magari mentre mangia tiene la bocca chiusa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 27,
+          "character": "Lisa (narratrice)",
+          "text": "Per organizzare al meglio la preparazione, la sera precedente aveva assegnato a ciascun membro della famiglia una semplicissima commissione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 28,
+          "type": "checklist",
+          "title": "📋 Missione principale",
+          "text": "Preparare 60 biscotti entro le ore 19:00.",
+          "items": [
+            {
+              "text": "Giulia — Comprare le decorazioni.",
+              "status": "pending"
+            },
+            {
+              "text": "Lisa — Procurarsi le spezie.",
+              "status": "pending"
+            },
+            {
+              "text": "Romeo — Comprare farina, burro e uova.",
+              "status": "pending"
+            },
+            {
+              "text": "Atena — Non rompere i coglioni.",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "character": "Pina",
+          "text": "Ho organizzato tutto. Cosa potrebbe andare storto?",
+          "type": "dialogue"
+        },
+        {
+          "id": 30,
+          "character": "Lisa (narratrice)",
+          "text": "Spoiler: Tutto.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Capitolo 1: Non disturbare Giulio piccolo",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/camera-da-letto.png",
+        "mobile": "/images/backgrounds/mobile/camera-da-letto.png"
+      },
+      "dialogues": [
+        {
+          "id": 31,
+          "text": "Ore 8:15.",
+          "type": "dialogue"
+        },
+        {
+          "id": 32,
+          "character": "Pina",
+          "text": "Cominciamo dalle decorazioni.",
+          "type": "dialogue"
+        },
+        {
+          "id": 33,
+          "text": "📞 Chiamata in corso...",
+          "type": "dialogue"
+        },
+        {
+          "id": 34,
+          "text": "📞 Nessuna risposta.",
+          "type": "dialogue"
+        },
+        {
+          "id": 35,
+          "character": "Pina",
+          "text": "Giuliani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 36,
+          "text": "📞 Seconda chiamata...",
+          "type": "dialogue"
+        },
+        {
+          "id": 37,
+          "text": "📞 Nessuna risposta.",
+          "type": "dialogue"
+        },
+        {
+          "id": 38,
+          "character": "Pina",
+          "text": "Giuliani Boccani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 39,
+          "text": "📞 Terza chiamata...",
+          "type": "dialogue"
+        },
+        {
+          "id": 40,
+          "text": "📞 Nessuna risposta.",
+          "type": "dialogue"
+        },
+        {
+          "id": 41,
+          "character": "Pina",
+          "text": "Ma a cosa le serve il telefono se non risponde mai?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 42,
+          "character": "Lisa (narratrice)",
+          "text": "Dopo sette tentativi, nostra madre prese una decisione estrema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 43,
+          "character": "Lisa (narratrice)",
+          "text": "Si recò direttamente presso il domicilio di Giulia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 44,
+          "character": "Lisa (narratrice)",
+          "text": "La camera accanto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 45,
+          "character": "Pina",
+          "text": "Buongiorno amore della mamma!",
+          "type": "dialogue"
+        },
+        {
+          "id": 46,
+          "character": "Giulia",
+          "text": "Vaffanculo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 47,
+          "character": "Pina",
+          "text": "Anche a te, tesoro.",
+          "type": "dialogue"
+        },
+        {
+          "id": 48,
+          "character": "Giulia",
+          "text": "Che vuoi?",
+          "type": "dialogue"
+        },
+        {
+          "id": 49,
+          "character": "Pina",
+          "text": "Hai comprato le decorazioni per i biscotti?",
+          "type": "dialogue"
+        },
+        {
+          "id": 50,
+          "character": "Giulia",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 51,
+          "character": "Pina",
+          "text": "Giulia?",
+          "type": "dialogue"
+        },
+        {
+          "id": 52,
+          "character": "Giulia",
+          "text": "No.",
+          "type": "dialogue"
+        },
+        {
+          "id": 53,
+          "character": "Pina",
+          "text": "E perché?",
+          "type": "dialogue"
+        },
+        {
+          "id": 54,
+          "character": "Giulia",
+          "text": "Perché ieri ero incazzata.",
+          "type": "dialogue"
+        },
+        {
+          "id": 55,
+          "character": "Pina",
+          "text": "E stamattina?",
+          "type": "dialogue"
+        },
+        {
+          "id": 56,
+          "character": "Giulia",
+          "text": "Pure.",
+          "type": "dialogue"
+        },
+        {
+          "id": 57,
+          "character": "Pina",
+          "text": "Ma ti sembra una motivazione valida?",
+          "type": "dialogue"
+        },
+        {
+          "id": 58,
+          "character": "Giulia",
+          "text": "Sì.",
+          "type": "dialogue"
+        },
+        {
+          "id": 59,
+          "character": "Lisa (narratrice)",
+          "text": "🎮 Come convincere Giulia?",
           "type": "question",
           "choices": [
             {
-              "text": "Sì, andiamo avanti!",
-              "next": "good-choice"
+              "text": "Utilizzare la \"terapia\".",
+              "next": "terapia"
             },
             {
-              "text": "No, torniamo indietro.",
-              "next": "bad-choice"
+              "text": "Ricattarla emotivamente.",
+              "next": "ricatto"
+            },
+            {
+              "text": "Minacciare Stitch.",
+              "next": "minaccia-stitch"
             }
           ]
         }
       ],
       "choices": {
-        "good-choice": [
+        "terapia": [
           {
-            "id": 4,
-            "character": "Protagonista",
-            "text": "Ottimo, la storia continua qui.",
+            "id": 60,
+            "character": "Pina",
+            "text": "Vieni qua, amore della mamma.",
+            "type": "dialogue"
+          },
+          {
+            "id": 61,
+            "character": "Giulia",
+            "text": "No.",
+            "type": "dialogue"
+          },
+          {
+            "id": 62,
+            "character": "Pina",
+            "text": "Terapia.",
+            "type": "dialogue"
+          },
+          {
+            "id": 63,
+            "text": "Rumore di un bacio.",
+            "type": "dialogue"
+          },
+          {
+            "id": 64,
+            "character": "Giulia",
+            "text": "Mamma",
+            "type": "dialogue"
+          },
+          {
+            "id": 65,
+            "character": "Pina",
+            "text": "Terapia",
+            "type": "dialogue"
+          },
+          {
+            "id": 66,
+            "text": "Altro bacio.",
+            "type": "dialogue"
+          },
+          {
+            "id": 67,
+            "character": "Giulia",
+            "text": "MAMMA.",
+            "type": "dialogue"
+          },
+          {
+            "id": 68,
+            "character": "Pina",
+            "text": "TERAPIA.",
+            "type": "dialogue"
+          },
+          {
+            "id": 69,
+            "character": "Giulia",
+            "text": "VA BENE, VADO A COMPRARE LE DECORAZIONI!",
+            "type": "dialogue"
+          },
+          {
+            "id": 70,
+            "text": "🏆 Obiettivo sbloccato — Terapia intensiva.",
+            "type": "banner",
+            "variant": "success"
+          }
+        ],
+        "ricatto": [
+          {
+            "id": 71,
+            "character": "Pina",
+            "text": "Va bene, vado io a fare la spesa.",
+            "type": "dialogue"
+          },
+          {
+            "id": 72,
+            "character": "Giulia",
+            "text": "Ma...",
+            "type": "dialogue"
+          },
+          {
+            "id": 73,
+            "character": "Pina",
+            "text": "Cosa?",
+            "type": "dialogue"
+          },
+          {
+            "id": 74,
+            "character": "Giulia",
+            "text": "Ma Giulio piccolo?",
+            "type": "dialogue"
+          },
+          {
+            "id": 75,
+            "character": "Pina",
+            "text": "Giulio piccolo ha due gambe e può andare al supermercato.",
+            "type": "dialogue"
+          },
+          {
+            "id": 76,
+            "character": "Giulia",
+            "text": "Giulio piccolo è stanco.",
+            "type": "dialogue"
+          },
+          {
+            "id": 77,
+            "character": "Pina",
+            "text": "Anche Peppa grande é stanca.",
             "type": "dialogue"
           }
         ],
-        "bad-choice": [
+        "minaccia-stitch": [
           {
-            "id": 5,
-            "character": "Protagonista",
-            "text": "Va bene, ci riproviamo più avanti.",
+            "id": 78,
+            "character": "Pina",
+            "text": "Va bene. Allora mi porto via questo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 79,
+            "character": "Giulia",
+            "text": "Posalo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 80,
+            "character": "Pina",
+            "text": "Secondo me nel sacco della raccolta degli indumenti usati ci sta benissimo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 81,
+            "character": "Giulia",
+            "text": "Jessica.",
+            "type": "dialogue"
+          },
+          {
+            "id": 82,
+            "character": "Pina",
+            "text": "Sì?",
+            "type": "dialogue"
+          },
+          {
+            "id": 83,
+            "character": "Giulia",
+            "text": "Hai tre secondi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 84,
+            "character": "Pina",
+            "text": "E tu hai venti minuti per andare al supermercato.",
             "type": "dialogue"
           }
         ]
       }
     },
     {
-      "id": 2,
-      "title": "Capitolo 2: La Fine",
-      "background": "",
+      "id": 3,
+      "title": "Capitolo 1: Non disturbare Giulio piccolo",
+      "selectable": false,
+      "background": {
+        "desktop": "/images/backgrounds/desktop/camera-da-letto.png",
+        "mobile": "/images/backgrounds/mobile/camera-da-letto.png"
+      },
       "dialogues": [
         {
-          "id": 6,
-          "character": "Narratore",
-          "text": "Questo è l'ultimo capitolo del template. Aggiungine quanti ne vuoi!",
+          "id": 85,
+          "character": "Giulia",
+          "text": "Comunque non serve andare a comprarle.",
           "type": "dialogue"
+        },
+        {
+          "id": 86,
+          "character": "Pina",
+          "text": "Perché?",
+          "type": "dialogue"
+        },
+        {
+          "id": 87,
+          "character": "Giulia",
+          "text": "Possiamo fare la glassa con lo zucchero a velo che abbiamo in casa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 88,
+          "character": "Pina",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 89,
+          "character": "Giulia",
+          "text": "Ho ragione?",
+          "type": "dialogue"
+        },
+        {
+          "id": 90,
+          "character": "Pina",
+          "text": "È quello che stavo pensando anch'io.",
+          "type": "dialogue"
+        },
+        {
+          "id": 91,
+          "character": "Giulia",
+          "text": "Certo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 92,
+          "character": "Pina",
+          "text": "Vieni qua che ti strizzo quelle belle guanciotte.",
+          "type": "dialogue"
+        },
+        {
+          "id": 93,
+          "character": "Giulia",
+          "text": "Non mi toccare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 94,
+          "text": "🍪 Decorazioni recuperate!",
+          "type": "banner",
+          "variant": "success",
+          "item": "decorazioni"
+        },
+        {
+          "id": 95,
+          "character": "Lisa (narratrice)",
+          "text": "E così, dopo appena quarantacinque minuti, nostra madre aveva risolto il primo problema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 96,
+          "character": "Giulia (narratrice)",
+          "text": "Grazie a me.",
+          "type": "dialogue"
+        },
+        {
+          "id": 97,
+          "character": "Lisa (narratrice)",
+          "text": "Che cosa vi siete dette dopo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 98,
+          "character": "Giulia (narratrice)",
+          "text": "\"Cose nostre\", non puoi sapere.",
+          "type": "dialogue"
+        },
+        {
+          "id": 99,
+          "character": "Lisa (narratrice)",
+          "text": "Ma sono la narratrice!",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Capitolo 2: Una trasferta di lavoro",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/sala-aeroporto.png",
+        "mobile": "/images/backgrounds/mobile/sala-aeroporto.png"
+      },
+      "dialogues": [
+        {
+          "id": 100,
+          "text": "Ore 10:00.",
+          "type": "dialogue"
+        },
+        {
+          "id": 101,
+          "character": "Pina",
+          "text": "Vediamo se almeno quell'altra ha fatto quello che le ho chiesto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 102,
+          "text": "📞 Videochiamata in arrivo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 103,
+          "character": "Lisa",
+          "text": "Ciao mamma!",
+          "type": "dialogue"
+        },
+        {
+          "id": 104,
+          "character": "Pina",
+          "text": "Dove sei?",
+          "type": "dialogue"
+        },
+        {
+          "id": 105,
+          "character": "Lisa",
+          "text": "Come stai?",
+          "type": "dialogue"
+        },
+        {
+          "id": 106,
+          "character": "Pina",
+          "text": "Dove sei?",
+          "type": "dialogue"
+        },
+        {
+          "id": 107,
+          "character": "Lisa",
+          "text": "Hai fatto colazione?",
+          "type": "dialogue"
+        },
+        {
+          "id": 108,
+          "character": "Pina",
+          "text": "LISANI.",
+          "type": "dialogue"
+        },
+        {
+          "id": 109,
+          "character": "Lisa",
+          "text": "In aeroporto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 110,
+          "character": "Pina",
+          "text": "MA COME IN AEROPORTO?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 111,
+          "character": "Lisa",
+          "text": "Ho un volo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 112,
+          "character": "Pina",
+          "text": "Oggi è la Vigilia!",
+          "type": "dialogue"
+        },
+        {
+          "id": 113,
+          "character": "Lisa",
+          "text": "Lo so, infatti c'è un casino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 114,
+          "character": "Pina",
+          "text": "Ti avevo chiesto una cosa sola. Le spezie per i biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 115,
+          "character": "Lisa",
+          "text": "Mamma, ma io lavoro.",
+          "type": "dialogue"
+        },
+        {
+          "id": 116,
+          "character": "Pina",
+          "text": "Anch'io lavoro.",
+          "type": "dialogue"
+        },
+        {
+          "id": 117,
+          "character": "Lisa",
+          "text": "Lo so.",
+          "type": "dialogue"
+        },
+        {
+          "id": 118,
+          "character": "Pina",
+          "text": "PER TE.",
+          "type": "dialogue"
+        },
+        {
+          "id": 119,
+          "character": "Lisa",
+          "text": "Appunto, già che ci siamo, hai mandato quella fattura?",
+          "type": "dialogue"
+        },
+        {
+          "id": 120,
+          "text": "Silenzio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 121,
+          "character": "Lisa (narratrice)",
+          "text": "In quel preciso momento vidi mia madre attraversare tutte le fasi della rabbia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 122,
+          "character": "Giulia (narratrice)",
+          "text": "Contemporaneamente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 123,
+          "character": "Pina",
+          "text": "Io non ce la faccio più. Tua sorella non ha fatto niente, tuo padre non so dove sia, il gatto piange da stamattina...",
+          "type": "dialogue"
+        },
+        {
+          "id": 124,
+          "character": "Lisa",
+          "text": "Mamma.",
+          "type": "dialogue"
+        },
+        {
+          "id": 125,
+          "character": "Pina",
+          "text": "E poi ti chiedo di prendere casa vicino a me e tu niente, devi sempre andare in giro per il mondo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 126,
+          "character": "Lisa",
+          "text": "Mamma!",
+          "type": "dialogue"
+        },
+        {
+          "id": 127,
+          "character": "Pina",
+          "text": "COSA?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 128,
+          "character": "Lisa",
+          "text": "Hai chiamato per le spezie o per sfogarti?",
+          "type": "dialogue"
+        },
+        {
+          "id": 129,
+          "character": "Lisa (narratrice)",
+          "text": "🎮 Rispondi a Lisa.",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Per le spezie.",
+              "next": "spezie-risposta"
+            },
+            {
+              "text": "Per sfogarmi.",
+              "next": "sfogo-risposta"
+            },
+            {
+              "text": "Già che ci siamo, parliamo di tuo padre.",
+              "next": "padre-risposta"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "spezie-risposta": [
+          {
+            "id": 130,
+            "character": "Pina",
+            "text": "Per le spezie, ovviamente.",
+            "type": "dialogue"
+          },
+          {
+            "id": 131,
+            "character": "Lisa",
+            "text": "Perfetto.",
+            "type": "dialogue"
+          },
+          {
+            "id": 132,
+            "character": "Pina",
+            "text": "Comunque tuo padre ieri...",
+            "type": "dialogue"
+          }
+        ],
+        "sfogo-risposta": [
+          {
+            "id": 133,
+            "character": "Pina",
+            "text": "Per sfogarmi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 134,
+            "character": "Lisa",
+            "text": "Apprezzo la sincerità.",
+            "type": "dialogue"
+          },
+          {
+            "id": 135,
+            "character": "Pina",
+            "text": "Allora, partiamo da tuo padre…",
+            "type": "dialogue"
+          }
+        ],
+        "padre-risposta": [
+          {
+            "id": 136,
+            "character": "Pina",
+            "text": "Siediti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 137,
+            "character": "Lisa",
+            "text": "Mamma, tra dieci minuti ho l'imbarco.",
+            "type": "dialogue"
+          },
+          {
+            "id": 138,
+            "character": "Pina",
+            "text": "Fai in tempo a cambiare volo?",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Capitolo 2: Una trasferta di lavoro",
+      "selectable": false,
+      "background": {
+        "desktop": "/images/backgrounds/desktop/sala-aeroporto.png",
+        "mobile": "/images/backgrounds/mobile/sala-aeroporto.png"
+      },
+      "dialogues": [
+        {
+          "id": 139,
+          "text": "47 minuti dopo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 140,
+          "character": "Pina",
+          "text": "...e questo è quello che ha fatto soltanto ieri.",
+          "type": "dialogue"
+        },
+        {
+          "id": 141,
+          "character": "Lisa",
+          "text": "Ho capito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 142,
+          "character": "Pina",
+          "text": "Comunque le spezie?",
+          "type": "dialogue"
+        },
+        {
+          "id": 143,
+          "character": "Lisa",
+          "text": "Mamma, guarda nella borsa marrone.",
+          "type": "dialogue"
+        },
+        {
+          "id": 144,
+          "character": "Pina",
+          "text": "Quale?",
+          "type": "dialogue"
+        },
+        {
+          "id": 145,
+          "character": "Lisa",
+          "text": "Quella della Coccinelle.",
+          "type": "dialogue"
+        },
+        {
+          "id": 146,
+          "character": "Pina",
+          "text": "Quale?",
+          "type": "dialogue"
+        },
+        {
+          "id": 147,
+          "character": "Lisa",
+          "text": "Quella grande.",
+          "type": "dialogue"
+        },
+        {
+          "id": 148,
+          "character": "Pina",
+          "text": "QUALE?",
+          "type": "dialogue"
+        },
+        {
+          "id": 149,
+          "character": "Lisa",
+          "text": "Ma quante cazzo ne hai?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 150,
+          "text": "Pina apre un armadio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 151,
+          "character": "Pina",
+          "text": "Sono tutte diverse.",
+          "type": "dialogue"
+        },
+        {
+          "id": 152,
+          "character": "Lisa",
+          "text": "Certo, mamma. Comunque quando sono tornata dall'ultimo viaggio ti ho portato un sacchetto di spezie. L'avevi messo lì dentro.",
+          "type": "dialogue"
+        },
+        {
+          "id": 153,
+          "text": "Pina rovista tra le borse.",
+          "type": "dialogue"
+        },
+        {
+          "id": 154,
+          "character": "Pina",
+          "text": "Cannella... zenzero... chiodi di garofano... Eccole!",
+          "type": "dialogue"
+        },
+        {
+          "id": 155,
+          "character": "Lisa",
+          "text": "Visto? Avevo ragione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 156,
+          "character": "Pina",
+          "text": "Lo sapevo che erano lì.",
+          "type": "dialogue"
+        },
+        {
+          "id": 157,
+          "character": "Lisa",
+          "text": "Ma se non sapevi nemmeno quale borsa fosse!",
+          "type": "dialogue"
+        },
+        {
+          "id": 158,
+          "character": "Pina",
+          "text": "Ciao amore, buon viaggio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 159,
+          "text": "📞 Chiamata terminata.",
+          "type": "dialogue"
+        },
+        {
+          "id": 160,
+          "text": "🌿 Spezie recuperate!",
+          "type": "banner",
+          "variant": "success",
+          "item": "spezie"
+        },
+        {
+          "id": 161,
+          "text": "🏆 Obiettivo sbloccato — Inventario infinito.",
+          "type": "banner",
+          "variant": "success"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Capitolo 3: Una missione semplicissima",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/soggiorno-calcio.png",
+        "mobile": "/images/backgrounds/mobile/soggiorno-calcio.png"
+      },
+      "dialogues": [
+        {
+          "id": 162,
+          "text": "Ore 12:30.",
+          "type": "dialogue"
+        },
+        {
+          "id": 163,
+          "character": "Pina",
+          "text": "Romeo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 164,
+          "character": "Romeo",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 165,
+          "character": "Pina",
+          "text": "Romeo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 166,
+          "character": "Romeo",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 167,
+          "character": "Pina",
+          "text": "ROMEO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 168,
+          "character": "Romeo",
+          "text": "EH?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 169,
+          "character": "Pina",
+          "text": "Hai fatto la spesa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 170,
+          "character": "Romeo",
+          "text": "COME?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 171,
+          "character": "Pina",
+          "text": "LA SPESA!",
+          "type": "dialogue"
+        },
+        {
+          "id": 172,
+          "character": "Romeo",
+          "text": "SÌ, BELLA DIFESA!",
+          "type": "dialogue"
+        },
+        {
+          "id": 173,
+          "text": "Pina gli toglie un auricolare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 174,
+          "character": "Romeo",
+          "text": "Oh, ma che fai?",
+          "type": "dialogue"
+        },
+        {
+          "id": 175,
+          "character": "Pina",
+          "text": "La spesa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 176,
+          "character": "Romeo",
+          "text": "Che spesa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 177,
+          "character": "Lisa (narratrice)",
+          "text": "A quel punto nostra madre comprese che qualcosa non era andato secondo i piani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 178,
+          "character": "Pina",
+          "text": "Farina. Burro. Uova.",
+          "type": "dialogue"
+        },
+        {
+          "id": 179,
+          "character": "Romeo",
+          "text": "Ah.",
+          "type": "dialogue"
+        },
+        {
+          "id": 180,
+          "character": "Pina",
+          "text": "Ah?",
+          "type": "dialogue"
+        },
+        {
+          "id": 181,
+          "character": "Romeo",
+          "text": "Me ne sono dimenticato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 182,
+          "character": "Pina",
+          "text": "Ti ho scritto un messaggio!",
+          "type": "dialogue"
+        },
+        {
+          "id": 183,
+          "character": "Romeo",
+          "text": "Eh.",
+          "type": "dialogue"
+        },
+        {
+          "id": 184,
+          "character": "Pina",
+          "text": "Ti ho lasciato un biglietto sul frigorifero!",
+          "type": "dialogue"
+        },
+        {
+          "id": 185,
+          "character": "Romeo",
+          "text": "Eh.",
+          "type": "dialogue"
+        },
+        {
+          "id": 186,
+          "character": "Pina",
+          "text": "Ti ho messo la lista dentro il casco della moto!",
+          "type": "dialogue"
+        },
+        {
+          "id": 187,
+          "character": "Romeo",
+          "text": "AH!",
+          "type": "dialogue"
+        },
+        {
+          "id": 188,
+          "character": "Pina",
+          "text": "Cosa?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 189,
+          "character": "Romeo",
+          "text": "Ecco cos'era quella cosa che mi dava fastidio in testa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 190,
+          "character": "Lisa (narratrice)",
+          "text": "🎮 Come gestire Romeo?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Spiegargli la situazione con calma.",
+              "next": "calma"
+            },
+            {
+              "text": "Spegnere la televisione.",
+              "next": "spegnere-tv"
+            },
+            {
+              "text": "Pronunciare la parola magica.",
+              "next": "parola-magica"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "calma": [
+          {
+            "id": 191,
+            "character": "Pina",
+            "text": "Romeo, ascoltami attentamente.",
+            "type": "dialogue"
+          },
+          {
+            "id": 192,
+            "character": "Romeo",
+            "text": "Dimmi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 193,
+            "character": "Pina",
+            "text": "Devi andare al supermercato a comprare tre cose.",
+            "type": "dialogue"
+          },
+          {
+            "id": 194,
+            "character": "Romeo",
+            "text": "Va bene.",
+            "type": "dialogue"
+          },
+          {
+            "id": 195,
+            "character": "Pina",
+            "text": "Ripetile.",
+            "type": "dialogue"
+          },
+          {
+            "id": 196,
+            "character": "Romeo",
+            "text": "Quando?",
+            "type": "dialogue"
+          },
+          {
+            "id": 197,
+            "character": "Pina",
+            "text": "Adesso.",
+            "type": "dialogue"
+          },
+          {
+            "id": 198,
+            "character": "Romeo",
+            "text": "No, quando me le hai dette?",
+            "type": "dialogue"
+          }
+        ],
+        "spegnere-tv": [
+          {
+            "id": 199,
+            "text": "La televisione si spegne.",
+            "type": "dialogue"
+          },
+          {
+            "id": 200,
+            "character": "Romeo",
+            "text": "PINA!",
+            "type": "dialogue"
+          },
+          {
+            "id": 201,
+            "character": "Pina",
+            "text": "Dimmi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 202,
+            "character": "Romeo",
+            "text": "STAVANO BATTENDO UN RIGORE!",
+            "type": "dialogue"
+          },
+          {
+            "id": 203,
+            "character": "Pina",
+            "text": "E tu tra poco batti la testa.",
+            "type": "dialogue"
+          }
+        ],
+        "parola-magica": [
+          {
+            "id": 204,
+            "character": "Pina",
+            "text": "Moto.",
+            "type": "dialogue"
+          },
+          {
+            "id": 205,
+            "text": "Romeo appare immediatamente in tenuta da motociclista.",
+            "type": "dialogue"
+          },
+          {
+            "id": 206,
+            "character": "Romeo",
+            "text": "Dove devo andare?",
+            "type": "dialogue"
+          },
+          {
+            "id": 207,
+            "character": "Pina",
+            "text": "Ah, adesso ci senti?",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Capitolo 3: Una missione semplicissima",
+      "selectable": false,
+      "background": {
+        "desktop": "/images/backgrounds/desktop/soggiorno-calcio.png",
+        "mobile": "/images/backgrounds/mobile/soggiorno-calcio.png"
+      },
+      "dialogues": [
+        {
+          "id": 208,
+          "character": "Pina",
+          "text": "Prendi la moto, vai a comprare gli ingredienti e torna subito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 209,
+          "character": "Romeo",
+          "text": "Ci penso io.",
+          "type": "dialogue"
+        },
+        {
+          "id": 210,
+          "text": "📷 Romeo pronto a partire in moto.",
+          "imagePath": "/images/moments/romeo-moto.jpeg",
+          "type": "image"
+        },
+        {
+          "id": 211,
+          "character": "Pina",
+          "text": "Farina, burro e uova.",
+          "type": "dialogue"
+        },
+        {
+          "id": 212,
+          "character": "Romeo",
+          "text": "Ho capito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 213,
+          "character": "Pina",
+          "text": "Farina, burro e uova.",
+          "type": "dialogue"
+        },
+        {
+          "id": 214,
+          "character": "Romeo",
+          "text": "Pina, non sono mica scemo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 215,
+          "text": "Romeo esce.",
+          "type": "dialogue"
+        },
+        {
+          "id": 216,
+          "text": "La porta si riapre.",
+          "type": "dialogue"
+        },
+        {
+          "id": 217,
+          "character": "Romeo",
+          "text": "Il latte serviva?",
+          "type": "dialogue"
+        },
+        {
+          "id": 218,
+          "character": "Pina",
+          "text": "VAI!",
+          "type": "dialogue"
+        },
+        {
+          "id": 219,
+          "text": "*Moto che parte*",
+          "type": "dialogue"
+        },
+        {
+          "id": 220,
+          "character": "Lisa (narratrice)",
+          "text": "E così nostro padre partì per una missione che avrebbe dovuto richiedere circa quindici minuti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 221,
+          "character": "Giulia (narratrice)",
+          "text": "Ricordatevi questa informazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 222,
+          "text": "📍 Romeo ha abbandonato il gruppo.",
+          "type": "banner",
+          "variant": "alert"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Capitolo 4: Il nemico in casa",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/cucina-innevata.png",
+        "mobile": "/images/backgrounds/mobile/cucina-innevata.png"
+      },
+      "dialogues": [
+        {
+          "id": 223,
+          "text": "Ore 15:30.",
+          "type": "dialogue"
+        },
+        {
+          "id": 224,
+          "character": "Lisa (narratrice)",
+          "text": "Erano passate tre ore.",
+          "type": "dialogue"
+        },
+        {
+          "id": 225,
+          "character": "Lisa (narratrice)",
+          "text": "Di nostro padre, nessuna traccia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 226,
+          "character": "Pina",
+          "text": "Va bene. Intanto preparo tutto il necessario.",
+          "type": "dialogue"
+        },
+        {
+          "id": 227,
+          "character": "Atena",
+          "text": "MIAOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 228,
+          "character": "Pina",
+          "text": "Cosa c'è?",
+          "type": "dialogue"
+        },
+        {
+          "id": 229,
+          "character": "Atena",
+          "text": "MIAOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 230,
+          "character": "Pina",
+          "text": "Hai mangiato?",
+          "type": "dialogue"
+        },
+        {
+          "id": 231,
+          "character": "Atena",
+          "text": "MIAOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 232,
+          "character": "Pina",
+          "text": "Hai l'acqua?",
+          "type": "dialogue"
+        },
+        {
+          "id": 233,
+          "character": "Atena",
+          "text": "MIAOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 234,
+          "character": "Pina",
+          "text": "E ALLORA CHE COSA VUOI?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 235,
+          "text": "🎬 Atena che miagola.",
+          "videoPath": "/videos/atena-miao.mp4",
+          "type": "video"
+        },
+        {
+          "id": 236,
+          "text": "Pina prende Atena in braccio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 237,
+          "character": "Atena",
+          "text": "Prrrrrrrr.",
+          "type": "dialogue"
+        },
+        {
+          "id": 238,
+          "text": "Pina la appoggia a terra.",
+          "type": "dialogue"
+        },
+        {
+          "id": 239,
+          "character": "Atena",
+          "text": "MIAOOOOOOOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 240,
+          "text": "La riprende in braccio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 241,
+          "character": "Atena",
+          "text": "Prrrrrrrr.",
+          "type": "dialogue"
+        },
+        {
+          "id": 242,
+          "text": "La rimette a terra.",
+          "type": "dialogue"
+        },
+        {
+          "id": 243,
+          "character": "Atena",
+          "text": "MIAOOOOOOOOOOOO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 244,
+          "character": "Pina",
+          "text": "Ho capito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 245,
+          "character": "Lisa (narratrice)",
+          "text": "Nostra madre si trovava di fronte a un problema di natura scientifica.",
+          "type": "dialogue"
+        },
+        {
+          "id": 246,
+          "character": "Lisa (narratrice)",
+          "text": "Per preparare i biscotti servivano due mani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 247,
+          "character": "Lisa (narratrice)",
+          "text": "Per impedire ad Atena di piangere, altre due.",
+          "type": "dialogue"
+        },
+        {
+          "id": 248,
+          "character": "Giulia (narratrice)",
+          "text": "Per un totale di quattro mani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 249,
+          "character": "Lisa (narratrice)",
+          "text": "Nostra madre ne possedeva due.",
+          "type": "dialogue"
+        },
+        {
+          "id": 250,
+          "character": "Lisa (narratrice)",
+          "text": "🎮 Come neutralizzare Atena?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Consegnarla a Giulia.",
+              "next": "consegnare-giulia"
+            },
+            {
+              "text": "Ignorare le sue richieste.",
+              "next": "ignorare"
+            },
+            {
+              "text": "Utilizzare le proprie abilità all'uncinetto.",
+              "next": "uncinetto"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "consegnare-giulia": [
+          {
+            "id": 251,
+            "character": "Pina",
+            "text": "Giuliani, tienimi il gatto.",
+            "type": "dialogue"
+          },
+          {
+            "id": 252,
+            "character": "Giulia",
+            "text": "Va bene.",
+            "type": "dialogue"
+          },
+          {
+            "id": 253,
+            "text": "Giulia prende Atena.",
+            "type": "dialogue"
+          },
+          {
+            "id": 254,
+            "text": "🎬 Giulia con Atena in braccio.",
+            "videoPath": "/videos/giulia-atena.mp4",
+            "type": "video"
+          },
+          {
+            "id": 255,
+            "character": "Atena",
+            "text": "MIAOOOOOO.",
+            "type": "dialogue"
+          },
+          {
+            "id": 256,
+            "character": "Giulia",
+            "text": "Vuole te.",
+            "type": "dialogue"
+          },
+          {
+            "id": 257,
+            "character": "Pina",
+            "text": "Prova a coccolarla.",
+            "type": "dialogue"
+          },
+          {
+            "id": 258,
+            "character": "Giulia",
+            "text": "Terapia.",
+            "type": "dialogue"
+          },
+          {
+            "id": 259,
+            "character": "Pina",
+            "text": "Non prendermi per il culo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 260,
+            "character": "Pina",
+            "text": "Aspetta un attimo...",
+            "type": "dialogue"
+          },
+          {
+            "id": 261,
+            "text": "🧶 Creazione oggetto in corso...",
+            "type": "banner",
+            "variant": "success"
+          }
+        ],
+        "ignorare": [
+          {
+            "id": 262,
+            "character": "Pina",
+            "text": "Basta. Adesso non ti ascolto più.",
+            "type": "dialogue"
+          },
+          {
+            "id": 263,
+            "character": "Atena",
+            "text": "MIAOOOOOO.",
+            "type": "dialogue"
+          },
+          {
+            "id": 264,
+            "character": "Atena",
+            "text": "MIAOOOOOOOOOO.",
+            "type": "dialogue"
+          },
+          {
+            "id": 265,
+            "text": "TUM. TUM. TUM.",
+            "type": "dialogue"
+          },
+          {
+            "id": 266,
+            "character": "Pina",
+            "text": "E adesso chi è?!",
+            "type": "dialogue"
+          },
+          {
+            "id": 267,
+            "character": "Giulia",
+            "text": "Il vicino che batte con la scopa.",
+            "type": "dialogue"
+          },
+          {
+            "id": 268,
+            "character": "Pina",
+            "text": "NO. UN'ALTRA VIGILIA COSÌ NO.",
+            "type": "dialogue"
+          },
+          {
+            "id": 269,
+            "character": "Pina",
+            "text": "Aspetta un attimo...",
+            "type": "dialogue"
+          },
+          {
+            "id": 270,
+            "text": "🧶 Creazione oggetto in corso...",
+            "type": "banner",
+            "variant": "success"
+          }
+        ],
+        "uncinetto": [
+          {
+            "id": 271,
+            "character": "Pina",
+            "text": "Aspetta un attimo...",
+            "type": "dialogue"
+          },
+          {
+            "id": 272,
+            "text": "🧶 Creazione oggetto in corso...",
+            "type": "banner",
+            "variant": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Capitolo 4: Il nemico in casa",
+      "selectable": false,
+      "background": {
+        "desktop": "/images/backgrounds/desktop/cucina-innevata.png",
+        "mobile": "/images/backgrounds/mobile/cucina-innevata.png"
+      },
+      "dialogues": [
+        {
+          "id": 273,
+          "text": "📷 Il marsupio porta-Atena.",
+          "imagePath": "/images/moments/marsupio-atena.jpeg",
+          "type": "image"
+        },
+        {
+          "id": 274,
+          "character": "Lisa",
+          "text": "In appena venticinque minuti, utilizzando le conoscenze tramandate da generazioni di donne, nostra madre realizzò qualcosa che avrebbe cambiato per sempre il corso della storia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 275,
+          "type": "checklist",
+          "title": "✨ Nuovo oggetto ottenuto",
+          "text": "Il marsupio porta-Atena",
+          "item": "marsupio",
+          "items": [
+            {
+              "text": "Mani disponibili +2"
+            },
+            {
+              "text": "Volume del gatto -100%"
+            },
+            {
+              "text": "Mobilità -40%"
+            },
+            {
+              "text": "Mal di schiena +75%"
+            }
+          ]
+        },
+        {
+          "id": 276,
+          "character": "Atena",
+          "text": "Prrrrrrrr.",
+          "type": "dialogue"
+        },
+        {
+          "id": 277,
+          "character": "Pina",
+          "text": "Finalmente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 278,
+          "character": "Giulia",
+          "text": "Mamma, hai praticamente inventato una borsa per il gatto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 279,
+          "character": "Pina",
+          "text": "Sì, ma questa almeno non l'ho pagata.",
+          "type": "dialogue"
+        },
+        {
+          "id": 280,
+          "character": "Giulia",
+          "text": "La Coccinelle dovrebbe iniziare a farle.",
+          "type": "dialogue"
+        },
+        {
+          "id": 281,
+          "character": "Pina",
+          "text": "Non darmi idee.",
+          "type": "dialogue"
+        },
+        {
+          "id": 282,
+          "text": "🐈 Atena neutralizzata!",
+          "type": "banner",
+          "variant": "success"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Capitolo 5: Protocollo Sanguinaria",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/cucina-innevata.png",
+        "mobile": "/images/backgrounds/mobile/cucina-innevata.png"
+      },
+      "dialogues": [
+        {
+          "id": 283,
+          "text": "Ore 17:00.",
+          "type": "dialogue"
+        },
+        {
+          "id": 284,
+          "character": "Pina",
+          "text": "Vediamo a che punto siamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 285,
+          "type": "checklist",
+          "title": "📋 Stato della missione",
+          "items": [
+            {
+              "text": "Decorazioni.",
+              "status": "done"
+            },
+            {
+              "text": "Spezie.",
+              "status": "done"
+            },
+            {
+              "text": "Gatto.",
+              "status": "done"
+            },
+            {
+              "text": "Farina.",
+              "status": "failed"
+            },
+            {
+              "text": "Burro.",
+              "status": "failed"
+            },
+            {
+              "text": "Uova.",
+              "status": "failed"
+            },
+            {
+              "text": "Romeo.",
+              "status": "unknown"
+            }
+          ]
+        },
+        {
+          "id": 286,
+          "character": "Pina",
+          "text": "Ma dove cazzo è finito?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 287,
+          "text": "📞 Squilla il telefono.",
+          "type": "dialogue"
+        },
+        {
+          "id": 288,
+          "character": "Romeo",
+          "text": "📞 Pina!",
+          "type": "dialogue"
+        },
+        {
+          "id": 289,
+          "character": "Pina",
+          "text": "📞 ROMEO! DOVE SEI?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 290,
+          "character": "Romeo",
+          "text": "📞 Fai una cosa, affacciati alla finestra.",
+          "type": "dialogue"
+        },
+        {
+          "id": 291,
+          "character": "Pina",
+          "text": "📞 Sei sotto casa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 292,
+          "character": "Romeo",
+          "text": "📞 No, volevo sapere se lì nevica.",
+          "type": "dialogue"
+        },
+        {
+          "id": 293,
+          "character": "Pina",
+          "text": "📞 Perché?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 294,
+          "character": "Romeo",
+          "text": "📞 Perché qua sì.",
+          "type": "dialogue"
+        },
+        {
+          "id": 295,
+          "character": "Pina",
+          "text": "📞 QUA DOVE?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 296,
+          "character": "Romeo",
+          "text": "📞 In Trentino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 297,
+          "character": "Pina",
+          "text": "📞 ...",
+          "type": "dialogue"
+        },
+        {
+          "id": 298,
+          "character": "Romeo",
+          "text": "📞 Pina?",
+          "type": "dialogue"
+        },
+        {
+          "id": 299,
+          "character": "Pina",
+          "text": "📞 ...",
+          "type": "dialogue"
+        },
+        {
+          "id": 300,
+          "character": "Romeo",
+          "text": "📞 Ci sei?",
+          "type": "dialogue"
+        },
+        {
+          "id": 301,
+          "character": "Pina",
+          "text": "📞 Ti avevo mandato al supermercato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 302,
+          "character": "Romeo",
+          "text": "📞 Eh.",
+          "type": "dialogue"
+        },
+        {
+          "id": 303,
+          "character": "Pina",
+          "text": "📞 AL SUPERMERCATO, ROMEO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 304,
+          "character": "Romeo",
+          "text": "📞 Sì, ma poi ho pensato che qua fanno quei biscotti buoni di Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 305,
+          "character": "Pina",
+          "text": "📞 E QUINDI?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 306,
+          "character": "Romeo",
+          "text": "📞 E quindi sono venuto a prenderli direttamente qua.",
+          "type": "dialogue"
+        },
+        {
+          "id": 307,
+          "character": "Pina",
+          "text": "📞 IN MOTO?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 308,
+          "character": "Romeo",
+          "text": "📞 Eh, mica prendevo l'aereo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 309,
+          "text": "📷 Romeo in Trentino.",
+          "imagePath": "/images/moments/romeo-trentino.jpeg",
+          "type": "image"
+        },
+        {
+          "id": 310,
+          "text": "⚠️ Pazienza di Pina esaurita. Modalità Sanguinaria attivata.",
+          "type": "banner",
+          "variant": "alert"
+        },
+        {
+          "id": 311,
+          "character": "Pina",
+          "text": "📞 IO VOLEVO FARLI I BISCOTTI!",
+          "type": "dialogue"
+        },
+        {
+          "id": 312,
+          "character": "Romeo",
+          "text": "📞 Ma questi sono già fatti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 313,
+          "character": "Pina",
+          "text": "📞 LO SO CHE SONO GIÀ FATTI!",
+          "type": "dialogue"
+        },
+        {
+          "id": 314,
+          "character": "Romeo",
+          "text": "📞 Allora perché ti arrabbi?",
+          "type": "dialogue"
+        },
+        {
+          "id": 315,
+          "text": "📞 Chiamata terminata.",
+          "type": "dialogue"
+        },
+        {
+          "id": 316,
+          "text": "Ore 17:15.",
+          "type": "dialogue"
+        },
+        {
+          "id": 317,
+          "character": "Pina",
+          "text": "Non ho gli ingredienti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 318,
+          "character": "Pina",
+          "text": "Non ho il tempo di andare a comprarli e preparare sessanta biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 319,
+          "character": "Pina",
+          "text": "Mio marito è in Trentino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 320,
+          "character": "Pina",
+          "text": "Una figlia è in giro per il mondo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 321,
+          "character": "Pina",
+          "text": "L'altra mi manda a fanculo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 322,
+          "character": "Pina",
+          "text": "E ho un gatto appeso al corpo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 323,
+          "character": "Pina",
+          "text": "Basta quest'anno niente biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 324,
+          "character": "Lisa (narratrice)",
+          "text": "Per la prima volta nella sua vita, nostra madre stava prendendo in considerazione l'idea di arrendersi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 325,
+          "text": "*piccolo rumore elettronico*",
+          "type": "dialogue"
+        },
+        {
+          "id": 326,
+          "character": "Bimby",
+          "text": "Bip.",
+          "type": "dialogue"
+        },
+        {
+          "id": 327,
+          "character": "Pina",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 328,
+          "character": "Bimby",
+          "text": "Bip bip.",
+          "type": "dialogue"
+        },
+        {
+          "id": 329,
+          "character": "Pina",
+          "text": "Ci mancavi solo tu.",
+          "type": "dialogue"
+        },
+        {
+          "id": 330,
+          "text": "Il display del Bimby si illumina.",
+          "type": "dialogue"
+        },
+        {
+          "id": 331,
+          "character": "Bimby",
+          "text": "Buonasera, Pina.",
+          "type": "dialogue"
+        },
+        {
+          "id": 332,
+          "character": "Pina",
+          "text": "Madonna, adesso parli pure?",
+          "type": "dialogue"
+        },
+        {
+          "id": 333,
+          "character": "Bimby",
+          "text": "Ho rilevato un livello di stress superiore del 740% alla media giornaliera.",
+          "type": "dialogue"
+        },
+        {
+          "id": 334,
+          "character": "Pina",
+          "text": "E quindi?",
+          "type": "dialogue"
+        },
+        {
+          "id": 335,
+          "character": "Bimby",
+          "text": "Desideri attivare il protocollo di emergenza?",
+          "type": "dialogue"
+        },
+        {
+          "id": 336,
+          "character": "Pina",
+          "text": "Che protocollo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 337,
+          "character": "Bimby",
+          "text": "Protocollo «Faccio tutto io, come al solito».",
+          "type": "dialogue"
+        },
+        {
+          "id": 338,
+          "character": "Pina",
+          "text": "Finalmente qualcuno che mi capisce.",
+          "type": "dialogue"
+        },
+        {
+          "id": 339,
+          "character": "Lisa (narratrice)",
+          "text": "🎮 Come salvare il Natale?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Attivare il protocollo del Bimby.",
+              "next": "finale-bimby"
+            },
+            {
+              "text": "Richiamare la famiglia all'ordine.",
+              "next": "finale-famiglia"
+            },
+            {
+              "text": "Aspettare Romeo e fidarsi del suo piano.",
+              "next": "finale-romeo"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "finale-bimby": [
+          {
+            "id": 340,
+            "character": "Pina",
+            "text": "Attiva il protocollo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 341,
+            "character": "Bimby",
+            "text": "Autorizzazione richiesta.",
+            "type": "dialogue"
+          },
+          {
+            "id": 342,
+            "character": "Pina",
+            "text": "Autorizzo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 343,
+            "character": "Bimby",
+            "text": "Per confermare, rispondi alla seguente domanda di sicurezza. Chi ha sempre ragione?",
+            "type": "dialogue"
+          },
+          {
+            "id": 344,
+            "type": "checklist",
+            "title": "Chi ha sempre ragione?",
+            "items": [
+              {
+                "text": "Pina"
+              },
+              {
+                "text": "Pina"
+              },
+              {
+                "text": "Pina"
+              }
+            ]
+          },
+          {
+            "id": 345,
+            "character": "Bimby",
+            "text": "Identità confermata.",
+            "type": "dialogue"
+          },
+          {
+            "id": 346,
+            "text": "La cucina inizia a tremare.",
+            "type": "dialogue"
+          },
+          {
+            "id": 347,
+            "text": "Dal Bimby escono due enormi braccia meccaniche. L'elettrodomestico si solleva dal piano della cucina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 348,
+            "character": "Bimby",
+            "text": "Scansione della dispensa in corso.",
+            "type": "dialogue"
+          },
+          {
+            "id": 349,
+            "character": "Bimby",
+            "text": "Farina individuata dietro il pacco di pasta.",
+            "type": "dialogue"
+          },
+          {
+            "id": 350,
+            "character": "Bimby",
+            "text": "Burro individuato nel congelatore.",
+            "type": "dialogue"
+          },
+          {
+            "id": 351,
+            "character": "Bimby",
+            "text": "Uova individuate nel secondo ripiano del frigorifero.",
+            "type": "dialogue"
+          },
+          {
+            "id": 352,
+            "character": "Pina",
+            "text": "Ma allora avevo già tutto?!",
+            "type": "dialogue"
+          },
+          {
+            "id": 353,
+            "character": "Bimby",
+            "text": "Affermativo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 354,
+            "character": "Pina",
+            "text": "E quello è andato in Trentino.",
+            "type": "dialogue"
+          },
+          {
+            "id": 355,
+            "character": "Bimby",
+            "text": "Vuoi procedere con la preparazione dei biscotti?",
+            "type": "dialogue"
+          },
+          {
+            "id": 356,
+            "character": "Pina",
+            "text": "Sì.",
+            "type": "dialogue"
+          },
+          {
+            "id": 357,
+            "character": "Bimby",
+            "text": "Tempo stimato: venticinque minuti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 358,
+            "character": "Pina",
+            "text": "E poi riesci anche a pulire?",
+            "type": "dialogue"
+          },
+          {
+            "id": 359,
+            "character": "Bimby",
+            "text": "Certamente.",
+            "type": "dialogue"
+          },
+          {
+            "id": 360,
+            "text": "Pina rimane immobile.",
+            "type": "dialogue"
+          },
+          {
+            "id": 361,
+            "character": "Pina",
+            "text": "Sei sposato?",
+            "type": "dialogue"
+          },
+          {
+            "id": 362,
+            "text": "🤖 Finale sbloccato — Il marito ideale.",
+            "type": "banner",
+            "variant": "success"
+          },
+          {
+            "id": 363,
+            "character": "Lisa (narratrice)",
+            "text": "Qualche ora dopo, Romeo rientra finalmente dal Trentino con un'ulteriore scorta di biscotti.",
+            "type": "dialogue"
+          }
+        ],
+        "finale-famiglia": [
+          {
+            "id": 364,
+            "character": "Pina",
+            "text": "No. Basta. Questa volta mi devono aiutare.",
+            "type": "dialogue"
+          },
+          {
+            "id": 365,
+            "text": "Pina apre il gruppo WhatsApp della famiglia.",
+            "type": "dialogue"
+          },
+          {
+            "id": 366,
+            "character": "Pina",
+            "text": "«Se entro dieci minuti non siete tutti in cucina, quest'anno a Natale vi regalo soltanto dei calzini fatti all'uncinetto.»",
+            "type": "dialogue"
+          },
+          {
+            "id": 367,
+            "text": "Doppia spunta blu.",
+            "type": "dialogue"
+          },
+          {
+            "id": 368,
+            "character": "Giulia",
+            "text": "💬 Arrivo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 369,
+            "character": "Lisa",
+            "text": "💬 Sono appena atterrata.",
+            "type": "dialogue"
+          },
+          {
+            "id": 370,
+            "character": "Romeo",
+            "text": "💬 Io faccio un po' fatica.",
+            "type": "dialogue"
+          },
+          {
+            "id": 371,
+            "character": "Lisa",
+            "text": "Allora, cosa dobbiamo fare?",
+            "type": "dialogue"
+          },
+          {
+            "id": 372,
+            "character": "Pina",
+            "text": "Tu controlla la dispensa. Tu guarda nel congelatore.",
+            "type": "dialogue"
+          },
+          {
+            "id": 373,
+            "character": "Giulia",
+            "text": "Mamma, c'è il burro.",
+            "type": "dialogue"
+          },
+          {
+            "id": 374,
+            "character": "Lisa",
+            "text": "Qua c'è un pacco intero di farina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 375,
+            "character": "Giulia",
+            "text": "E nel frigorifero ci sono le uova.",
+            "type": "dialogue"
+          },
+          {
+            "id": 376,
+            "character": "Pina",
+            "text": "...",
+            "type": "dialogue"
+          },
+          {
+            "id": 377,
+            "character": "Lisa",
+            "text": "Mamma, avevi già tutto.",
+            "type": "dialogue"
+          },
+          {
+            "id": 378,
+            "character": "Pina",
+            "text": "Giá.",
+            "type": "dialogue"
+          },
+          {
+            "id": 379,
+            "character": "Giulia",
+            "text": "E allora perché hai mandato papà a fare la spesa?",
+            "type": "dialogue"
+          },
+          {
+            "id": 380,
+            "character": "Pina",
+            "text": "Perché volevo stare un po' tranquilla.",
+            "type": "dialogue"
+          },
+          {
+            "id": 381,
+            "text": "Lisa impasta, Giulia decora, Pina dirige i lavori con Atena nel marsupio.",
+            "type": "dialogue"
+          },
+          {
+            "id": 382,
+            "character": "Pina",
+            "text": "Giulia, ma che cos'è quello?",
+            "type": "dialogue"
+          },
+          {
+            "id": 383,
+            "character": "Giulia",
+            "text": "Un omino di pan di zenzero.",
+            "type": "dialogue"
+          },
+          {
+            "id": 384,
+            "character": "Pina",
+            "text": "E perché gli hai messo una pallina argentata sul naso?",
+            "type": "dialogue"
+          },
+          {
+            "id": 385,
+            "character": "Giulia",
+            "text": "È un piercing.",
+            "type": "dialogue"
+          },
+          {
+            "id": 386,
+            "character": "Pina",
+            "text": "MA PERCHÉ VI DOVETE DETURPARE IL VISO?!",
+            "type": "dialogue"
+          },
+          {
+            "id": 387,
+            "character": "Lisa",
+            "text": "Mamma, è un biscotto.",
+            "type": "dialogue"
+          },
+          {
+            "id": 388,
+            "character": "Pina",
+            "text": "E ALLORA PERCHÉ DOVETE DETURPARE IL BISCOTTO?!",
+            "type": "dialogue"
+          },
+          {
+            "id": 389,
+            "text": "🍪 Finale sbloccato — La famiglia Boccani.",
+            "type": "banner",
+            "variant": "success"
+          },
+          {
+            "id": 390,
+            "character": "Lisa (narratrice)",
+            "text": "Qualche ora dopo, Romeo rientra finalmente dal Trentino con un'ulteriore scorta di biscotti.",
+            "type": "dialogue"
+          }
+        ],
+        "finale-romeo": [
+          {
+            "id": 391,
+            "character": "Lisa (narratrice)",
+            "text": "Contro ogni previsione, nostra madre decise di riporre la propria fiducia in nostro padre.",
+            "type": "dialogue"
+          },
+          {
+            "id": 392,
+            "character": "Giulia (narratrice)",
+            "text": "Una scelta discutibile.",
+            "type": "dialogue"
+          },
+          {
+            "id": 393,
+            "text": "*rombo di una moto in lontananza*",
+            "type": "dialogue"
+          },
+          {
+            "id": 394,
+            "character": "Romeo",
+            "text": "PINAAAAA!",
+            "type": "dialogue"
+          },
+          {
+            "id": 395,
+            "text": "Frenata.",
+            "type": "dialogue"
+          },
+          {
+            "id": 396,
+            "character": "Romeo",
+            "text": "Ce l'ho fatta!",
+            "type": "dialogue"
+          },
+          {
+            "id": 397,
+            "character": "Pina",
+            "text": "Fammi vedere questi benedetti biscotti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 398,
+            "text": "Romeo apre il primo sacco.",
+            "type": "dialogue"
+          },
+          {
+            "id": 399,
+            "text": "Sessanta omini di pan di zenzero perfettamente integri, ancora da decorare.",
+            "type": "dialogue"
+          },
+          {
+            "id": 400,
+            "character": "Pina",
+            "text": "Ma sono bellissimi!",
+            "type": "dialogue"
+          },
+          {
+            "id": 401,
+            "character": "Romeo",
+            "text": "Li ho fatti io.",
+            "type": "dialogue"
+          },
+          {
+            "id": 402,
+            "character": "Pina",
+            "text": "Romeo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 403,
+            "character": "Romeo",
+            "text": "Eh?",
+            "type": "dialogue"
+          },
+          {
+            "id": 404,
+            "character": "Pina",
+            "text": "Li hai comprati.",
+            "type": "dialogue"
+          },
+          {
+            "id": 405,
+            "character": "Romeo",
+            "text": "E chi è andato a comprarli?",
+            "type": "dialogue"
+          },
+          {
+            "id": 406,
+            "character": "Pina",
+            "text": "Tu.",
+            "type": "dialogue"
+          },
+          {
+            "id": 407,
+            "character": "Romeo",
+            "text": "E allora li ho fatti io.",
+            "type": "dialogue"
+          },
+          {
+            "id": 408,
+            "character": "Pina",
+            "text": "E nell'altro sacco cosa c'è?",
+            "type": "dialogue"
+          },
+          {
+            "id": 409,
+            "character": "Romeo",
+            "text": "Farina, burro e uova.",
+            "type": "dialogue"
+          },
+          {
+            "id": 410,
+            "character": "Pina",
+            "text": "...",
+            "type": "dialogue"
+          },
+          {
+            "id": 411,
+            "character": "Romeo",
+            "text": "Hai visto che me lo sono ricordato?",
+            "type": "dialogue"
+          },
+          {
+            "id": 412,
+            "text": "Pina guarda Romeo. Poi guarda i biscotti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 413,
+            "character": "Pina",
+            "text": "Giuliani! Lisani! Venite a decorare!",
+            "type": "dialogue"
+          },
+          {
+            "id": 414,
+            "character": "Romeo",
+            "text": "E io?",
+            "type": "dialogue"
+          },
+          {
+            "id": 415,
+            "character": "Pina",
+            "text": "Tu pulisci la cucina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 416,
+            "character": "Romeo",
+            "text": "Non ho sentito.",
+            "type": "dialogue"
+          },
+          {
+            "id": 417,
+            "character": "Pina",
+            "text": "LO SO.",
+            "type": "dialogue"
+          },
+          {
+            "id": 418,
+            "text": "🏍️ Finale sbloccato — Il corriere delle Dolomiti.",
+            "type": "banner",
+            "variant": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "title": "Epilogo: Un Natale in famiglia",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/festa-salotto.png",
+        "mobile": "/images/backgrounds/mobile/festa-salotto.png"
+      },
+      "dialogues": [
+        {
+          "id": 419,
+          "text": "biscottini",
+          "videoPath": "/videos/biscotti-piercing.mp4",
+          "type": "video"
+        },
+        {
+          "id": 420,
+          "text": "Ore 20:30.",
+          "type": "dialogue"
+        },
+        {
+          "id": 421,
+          "type": "checklist",
+          "title": "🎄 Missione completata",
+          "items": [
+            {
+              "text": "Biscotti preparati: 60/60",
+              "status": "done"
+            },
+            {
+              "text": "Natale salvato.",
+              "status": "done"
+            }
+          ]
+        },
+        {
+          "id": 422,
+          "character": "Lisa (narratrice)",
+          "text": "Nonostante tutte le difficoltà, nostra madre era riuscita a portare a termine la sua missione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 423,
+          "character": "Giulia (narratrice)",
+          "text": "E nessuno era stato diseredato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 424,
+          "character": "Lisa (narratrice)",
+          "text": "Per il momento.",
+          "type": "dialogue"
+        },
+        {
+          "id": 425,
+          "character": "Pina",
+          "text": "Allora, questi sono per la zia, questi per i parenti...",
+          "type": "dialogue"
+        },
+        {
+          "id": 426,
+          "character": "Pina",
+          "text": "E questi per il vicino della zia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 427,
+          "character": "Giulia",
+          "text": "Ma davvero gli dai i biscotti?",
+          "type": "dialogue"
+        },
+        {
+          "id": 428,
+          "character": "Pina",
+          "text": "Certo. È Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 429,
+          "text": "TUM. TUM. TUM.",
+          "type": "dialogue"
+        },
+        {
+          "id": 430,
+          "character": "Romeo",
+          "text": "Chi è?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 431,
+          "character": "Romeo",
+          "text": "ADESSO SCENDO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 432,
+          "character": "Lisa",
+          "text": "Papà, fermo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 433,
+          "character": "Lisa",
+          "text": "PAPÀ, FERMO.",
+          "type": "dialogue"
+        },
+        {
+          "id": 434,
+          "character": "Giulia",
+          "text": "Oddio, come quella volta dalla zia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 435,
+          "text": "Din don.",
+          "type": "dialogue"
+        },
+        {
+          "id": 436,
+          "character": "Pina",
+          "text": "Speriamo di no.",
+          "type": "dialogue"
+        },
+        {
+          "id": 437,
+          "text": "Din don.",
+          "type": "dialogue"
+        },
+        {
+          "id": 438,
+          "character": "Lisa",
+          "text": "Vado ad aprire.",
+          "type": "dialogue"
+        },
+        {
+          "id": 439,
+          "character": "Poliziotto",
+          "text": "Buonasera.",
+          "type": "dialogue"
+        },
+        {
+          "id": 440,
+          "character": "Pina",
+          "text": "Ma porca miseria, anche quest'anno?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 441,
+          "character": "Poliziotto",
+          "text": "Signora, si ricorda di noi?",
+          "type": "dialogue"
+        },
+        {
+          "id": 442,
+          "character": "Pina",
+          "text": "Certo che mi ricordo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 443,
+          "character": "Poliziotto",
+          "text": "Passavamo da queste parti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 444,
+          "character": "Poliziotto",
+          "text": "Abbiamo saputo che faceva i biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 445,
+          "character": "Lisa (narratrice)",
+          "text": "E fu così che, ancora una volta, ci ritrovammo a festeggiare il Natale con le forze dell'ordine.",
+          "type": "dialogue"
+        },
+        {
+          "id": 446,
+          "character": "Giulia (narratrice)",
+          "text": "Almeno quest'anno ci sono venuti spontaneamente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 447,
+          "character": "Poliziotto",
+          "text": "Signora, complimenti. Questi biscotti sono buonissimi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 448,
+          "character": "Pina",
+          "text": "Grazie!",
+          "type": "dialogue"
+        },
+        {
+          "id": 449,
+          "character": "Romeo",
+          "text": "Li ho fatti io.",
+          "type": "dialogue"
+        },
+        {
+          "id": 450,
+          "text": "🎬 Romeo assaggia i biscotti.",
+          "videoPath": "/videos/poliziotto-biscotti.mp4",
+          "type": "video"
+        },
+        {
+          "id": 451,
+          "character": "Pina",
+          "text": "ROMEO!",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Dedica finale",
+      "background": {
+        "desktop": "/images/backgrounds/desktop/dedica-finale.png",
+        "mobile": "/images/backgrounds/mobile/dedica-finale.png"
+      },
+      "dialogues": [
+        {
+          "id": 452,
+          "character": "Lisa",
+          "text": "Mamma, sappiamo che a volte ti facciamo impazzire.",
+          "type": "dialogue"
+        },
+        {
+          "id": 453,
+          "character": "Giulia",
+          "text": "Qualche volta.",
+          "type": "dialogue"
+        },
+        {
+          "id": 454,
+          "character": "Lisa",
+          "text": "Sappiamo che non sempre rispondiamo al telefono.",
+          "type": "dialogue"
+        },
+        {
+          "id": 455,
+          "character": "Giulia",
+          "text": "Quello è un mio problema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 456,
+          "character": "Lisa",
+          "text": "Che siamo sempre in giro.",
+          "type": "dialogue"
+        },
+        {
+          "id": 457,
+          "character": "Lisa",
+          "text": "Che ti chiediamo mille cose.",
+          "type": "dialogue"
+        },
+        {
+          "id": 458,
+          "character": "Lisa",
+          "text": "E che probabilmente, senza di te, questa famiglia non riuscirebbe a organizzare nemmeno una colazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 459,
+          "character": "Giulia",
+          "text": "Però il caffè lo sappiamo fare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 460,
+          "character": "Lisa",
+          "text": "Volevamo semplicemente dirti grazie.",
+          "type": "dialogue"
+        },
+        {
+          "id": 461,
+          "character": "Lisa",
+          "text": "Per tutto quello che fai per noi, anche quando non te lo chiediamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 462,
+          "character": "Lisa",
+          "text": "Per la pazienza che hai.",
+          "type": "dialogue"
+        },
+        {
+          "id": 463,
+          "character": "Lisa",
+          "text": "Per tutte le volte che ci ascolti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 464,
+          "character": "Lisa",
+          "text": "E per tutti quei piccoli gesti che, ormai, diamo troppo spesso per scontati.",
+          "type": "dialogue"
+        },
+        {
+          "id": 465,
+          "character": "Giulia",
+          "text": "Anche per la terapia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 466,
+          "character": "Lisa",
+          "text": "Soprattutto per la terapia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 467,
+          "text": "❤️ Buon Natale, mamma! Con amore, Lisani e Giuliani Boccani.",
+          "type": "banner",
+          "variant": "success"
+        },
+        {
+          "id": 468,
+          "text": "🎬 Video finale di auguri delle figlie.",
+          "videoPath": "/videos/dedica-finale.mp4",
+          "type": "video"
         }
       ]
     }
