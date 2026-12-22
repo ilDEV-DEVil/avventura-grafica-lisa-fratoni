@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import CharacterIcon from './CharacterIcon';
 import ItemIcon from './ItemIcon';
 import DialogueSystem from './DialogueSystem';
 import AudioPlayer from './AudioPlayer';
 import BackgroundImage from './BackgroundImage';
 import gameConfig from '../config/story.json';
+import { withBase } from '../utils/assetPath';
 import './GameContainer.css';
 
 const GameContainer = ({ onBackToHome, onGameComplete, initialChapter = 0 }) => {
@@ -13,6 +14,17 @@ const GameContainer = ({ onBackToHome, onGameComplete, initialChapter = 0 }) => 
   const [choiceDialogues, setChoiceDialogues] = useState(null);
   const [currentDialogueIndex, setCurrentDialogueIndex] = useState(0);
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
+
+  // Precarica tutti i ritratti dei personaggi non appena si entra in partita, così
+  // il cambio personaggio a ogni battuta non aspetta mai un download a freddo.
+  useEffect(() => {
+    Object.values(gameConfig.characters).forEach(({ image }) => {
+      if (image) {
+        const preload = new Image();
+        preload.src = withBase(image);
+      }
+    });
+  }, []);
 
   const chapter = gameConfig.chapters[currentChapter];
   const currentDialogues = choiceDialogues ?? chapter.dialogues;

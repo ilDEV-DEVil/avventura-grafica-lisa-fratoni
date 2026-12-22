@@ -9,6 +9,7 @@ const CharacterIcon = ({ characterName, characterImage }) => {
           src={withBase(characterImage)}
           alt={characterName || 'Personaggio'}
           className="character-image"
+          decoding="async"
         />
       ) : (
         <div className="character-icon-text">
