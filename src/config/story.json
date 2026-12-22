@@ -1,0 +1,84 @@
+{
+  "title": "La Tua Avventura",
+  "subtitle": "Una storia interattiva",
+  "backgroundMusic": "",
+  "homeBackground": "",
+  "characters": {
+    "Narratore": {
+      "image": "",
+      "name": "Narratore"
+    },
+    "Protagonista": {
+      "image": "",
+      "name": "Protagonista"
+    }
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Capitolo 1: L'Inizio",
+      "background": "",
+      "dialogues": [
+        {
+          "id": 1,
+          "character": "Narratore",
+          "text": "Benvenuto in questa avventura grafica di esempio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 2,
+          "character": "Protagonista",
+          "text": "Sostituisci questo file con la tua storia e i tuoi personaggi!",
+          "type": "dialogue"
+        },
+        {
+          "id": 3,
+          "character": "Narratore",
+          "text": "Vuoi continuare l'avventura?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Sì, andiamo avanti!",
+              "next": "good-choice"
+            },
+            {
+              "text": "No, torniamo indietro.",
+              "next": "bad-choice"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "good-choice": [
+          {
+            "id": 4,
+            "character": "Protagonista",
+            "text": "Ottimo, la storia continua qui.",
+            "type": "dialogue"
+          }
+        ],
+        "bad-choice": [
+          {
+            "id": 5,
+            "character": "Protagonista",
+            "text": "Va bene, ci riproviamo più avanti.",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Capitolo 2: La Fine",
+      "background": "",
+      "dialogues": [
+        {
+          "id": 6,
+          "character": "Narratore",
+          "text": "Questo è l'ultimo capitolo del template. Aggiungine quanti ne vuoi!",
+          "type": "dialogue"
+        }
+      ]
+    }
+  ]
+}

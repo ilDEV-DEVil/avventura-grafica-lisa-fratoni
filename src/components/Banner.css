@@ -1,0 +1,37 @@
+.banner-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(12px, 4vw, 40px);
+  box-sizing: border-box;
+  /* Lo sfondo scurito non deve "rubare" i click ai bottoni Indietro/Avanti
+     sotto di lui: lascia passare i click ovunque tranne che sulla card. */
+  pointer-events: none;
+}
+
+.banner-dialog {
+  position: static;
+  margin: 0;
+  max-width: min(90vw, 500px);
+  box-sizing: border-box;
+  text-align: center;
+  pointer-events: auto;
+}
+
+.banner-text {
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0;
+}
+
+.banner-dialog.is-alert .banner-text {
+  color: #e76e55;
+}
+
+.banner-dialog.is-success .banner-text {
+  color: #92cc41;
+}

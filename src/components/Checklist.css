@@ -1,0 +1,49 @@
+.banner-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(12px, 4vw, 40px);
+  box-sizing: border-box;
+  /* Lo sfondo scurito non deve "rubare" i click ai bottoni Indietro/Avanti
+     sotto di lui: lascia passare i click ovunque tranne che sulla card. */
+  pointer-events: none;
+}
+
+.checklist-dialog {
+  position: static;
+  margin: 0;
+  max-width: min(90vw, 500px);
+  max-height: 80vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+  pointer-events: auto;
+}
+
+.checklist-dialog > .title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 12px;
+}
+
+.checklist-text {
+  margin-bottom: 12px;
+}
+
+.checklist-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.checklist-icon {
+  margin-right: 8px;
+}

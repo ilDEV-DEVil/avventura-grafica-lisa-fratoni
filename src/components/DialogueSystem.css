@@ -1,0 +1,121 @@
+.dialogue-container {
+  width: 80vw;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 16px auto;
+  gap: 16px;
+  min-height: 0;
+}
+
+.dialogue-text-box {
+  min-height: 0;
+}
+
+/* Il testo lungo scorre dentro il box di dialogo invece di spingere
+   i bottoni/le scelte fuori dallo schermo (niente scroll di pagina). */
+.dialogue-text-scroll {
+  max-height: 35vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-height: 500px) {
+  .dialogue-text-scroll {
+    max-height: 25vh;
+  }
+}
+
+.dialogue-box {
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid #fff;
+  border-radius: 10px;
+  padding: 20px;
+  color: white;
+  font-family: 'Press Start 2P', cursive !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.character-name {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+
+.dialogue-text {
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.next-button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  float: right;
+  transition: background-color 0.3s;
+}
+
+.next-button:hover {
+  background: #45a049;
+}
+
+.choices-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .choices-container {
+    flex-direction: column;
+  }
+
+  .choices-container .nes-btn {
+    width: calc(100% - 8px);
+    box-sizing: border-box;
+  }
+}
+
+.choice-button {
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  flex: 1;
+  min-width: 120px;
+  transition: background-color 0.3s;
+}
+
+.choice-button:hover {
+  background: #1976d2;
+}
+
+.dialogue-nav-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  /* Deve dipingere sopra l'overlay scurito di Banner/Checklist (z-index 9999),
+     cosi quando compaiono resta visibilmente "attivo" e non scurito. */
+  position: relative;
+  z-index: 10000;
+}
+
+.nes-btn.is-indietro {
+  color: #209cee;
+}
+
+.nes-btn.is-indietro:hover {
+  color: #108de0;
+}

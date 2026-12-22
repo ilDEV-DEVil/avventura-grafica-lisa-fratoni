@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Tua Avventura</title>
+
+    <!-- Anteprima di condivisione (WhatsApp, Facebook, ecc.): i crawler non eseguono
+         JS, quindi questi tag NON si aggiornano da soli leggendo story.json — vanno
+         modificati a mano in onboarding, insieme a title/subtitle in story.json. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="La Tua Avventura" />
+    <meta property="og:description" content="Una storia interattiva" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

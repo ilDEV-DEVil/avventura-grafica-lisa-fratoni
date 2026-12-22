@@ -1,0 +1,67 @@
+.end-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.end-screen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 100;
+  color: white;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  font-family: 'Press Start 2P', cursive !important;
+  width: min(90vw, 600px);
+  box-sizing: border-box;
+}
+
+.title-box {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 16px 24px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.end-message {
+  font-size: 24px;
+  margin: 0;
+  font-weight: bold;
+  overflow-wrap: break-word;
+}
+
+.end-qr {
+  width: 180px;
+  height: 180px;
+  max-width: 100%;
+  background: #fff;
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 12px;
+}
+
+.back-home-btn-static {
+  font-size: 10px;
+  line-height: 1;
+  padding: 6px 10px;
+}
+
+@media (max-width: 480px) {
+  .end-screen {
+    padding: 24px;
+    gap: 16px;
+  }
+
+  .end-message {
+    font-size: 16px;
+  }
+}

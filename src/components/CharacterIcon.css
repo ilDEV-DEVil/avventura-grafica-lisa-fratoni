@@ -1,0 +1,42 @@
+.character-icon {
+  height: 300px;
+  max-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+@media (min-width: 901px) {
+  .character-icon {
+    height: 450px;
+  }
+}
+
+@media (max-height: 500px) {
+  .character-icon {
+    height: 100px;
+    margin: 8px auto;
+  }
+}
+
+.character-icon-text {
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.character-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: none;
+}
+
+.character-name-label {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
