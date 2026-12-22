@@ -1,8 +1,10 @@
 import { useRef, useEffect } from 'react';
+import { withBase } from '../utils/assetPath';
 import './VideoPlayer.css';
 
 const VideoPlayer = ({ videoPath, onStart, onEnded }) => {
   const videoRef = useRef(null);
+  const resolvedPath = withBase(videoPath);
 
   useEffect(() => {
     const videoElement = videoRef.current;
@@ -20,7 +22,7 @@ const VideoPlayer = ({ videoPath, onStart, onEnded }) => {
       const handleError = () => {
         // Video non caricabile (path sbagliato, file mancante...): non blocchiamo
         // il giocatore, avanziamo come se il video fosse finito.
-        console.error('Impossibile caricare il video:', videoPath);
+        console.error('Impossibile caricare il video:', resolvedPath);
         handleEnded();
       };
 
@@ -42,14 +44,14 @@ const VideoPlayer = ({ videoPath, onStart, onEnded }) => {
         videoElement.removeEventListener('error', handleError);
       };
     }
-  }, [onEnded, onStart, videoPath]);
+  }, [onEnded, onStart, resolvedPath]);
 
   return (
     <div className="video-overlay">
       <div className="video-frame nes-container is-dark">
         <video
           ref={videoRef}
-          src={videoPath}
+          src={resolvedPath}
           controls
           playsInline
           webkit-playsinline="true"

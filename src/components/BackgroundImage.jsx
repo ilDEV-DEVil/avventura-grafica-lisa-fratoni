@@ -1,3 +1,4 @@
+import { withBase } from '../utils/assetPath';
 import './BackgroundImage.css';
 
 const MOBILE_BREAKPOINT = '(max-width: 768px)';
@@ -6,8 +7,8 @@ const BackgroundImage = ({ backgroundImage }) => {
   if (!backgroundImage) return null;
 
   const isResponsive = typeof backgroundImage === 'object';
-  const desktopSrc = isResponsive ? backgroundImage.desktop : backgroundImage;
-  const mobileSrc = isResponsive ? backgroundImage.mobile : null;
+  const desktopSrc = withBase(isResponsive ? backgroundImage.desktop : backgroundImage);
+  const mobileSrc = withBase(isResponsive ? backgroundImage.mobile : null);
   const fallbackSrc = desktopSrc || mobileSrc;
 
   if (!fallbackSrc) return null;

@@ -1,12 +1,14 @@
 import { useEffect, useRef } from 'react';
+import { withBase } from '../utils/assetPath';
 import './AudioPlayer.css';
 
 const AudioPlayer = ({ musicPath, shouldPlay, volume = 0.3 }) => {
   const audioRef = useRef(null);
+  const resolvedPath = withBase(musicPath);
 
   useEffect(() => {
     const audioElement = audioRef.current;
-    if (!audioElement || !musicPath) {
+    if (!audioElement || !resolvedPath) {
       return;
     }
 
@@ -19,9 +21,9 @@ const AudioPlayer = ({ musicPath, shouldPlay, volume = 0.3 }) => {
     } else {
       audioElement.pause();
     }
-  }, [musicPath, shouldPlay, volume]);
+  }, [resolvedPath, shouldPlay, volume]);
 
-  if (!musicPath) return null;
+  if (!resolvedPath) return null;
 
   return (
     <div className="audio-player">
@@ -30,8 +32,8 @@ const AudioPlayer = ({ musicPath, shouldPlay, volume = 0.3 }) => {
         preload="auto"
         loop
       >
-        <source src={musicPath} type="audio/mpeg" />
-        <source src={musicPath} type="audio/wav" />
+        <source src={resolvedPath} type="audio/mpeg" />
+        <source src={resolvedPath} type="audio/wav" />
         Il tuo browser non supporta l'elemento audio.
       </audio>
     </div>

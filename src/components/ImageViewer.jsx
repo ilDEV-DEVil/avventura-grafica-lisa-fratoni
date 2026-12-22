@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { withBase } from '../utils/assetPath';
 import './ImageViewer.css';
 
 const ImageViewer = ({ dialogue }) => {
@@ -19,7 +20,7 @@ const ImageViewer = ({ dialogue }) => {
   return (
     <div className="image-viewer-overlay">
       <dialog ref={dialogRef} className="nes-dialog is-dark is-rounded image-viewer-dialog">
-        <img src={dialogue.imagePath} alt={dialogue.text || 'Foto'} className="image-viewer-photo" />
+        <img src={withBase(dialogue.imagePath)} alt={dialogue.text || 'Foto'} className="image-viewer-photo" />
         {dialogue.text && <p className="image-viewer-caption">{dialogue.text}</p>}
       </dialog>
     </div>
