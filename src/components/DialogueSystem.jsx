@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import VideoPlayer from './VideoPlayer';
 import Banner from './Banner';
 import Checklist from './Checklist';
+import ImageViewer from './ImageViewer';
 import { features } from '../config/features';
 import './DialogueSystem.css';
 
@@ -79,11 +80,13 @@ const DialogueSystem = ({ dialogues, onChoice, onVideoStart, onVideoEnd, onDialo
         <Banner dialogue={currentDialogue} />
       ) : currentDialogue.type === 'checklist' ? (
         <Checklist dialogue={currentDialogue} />
+      ) : currentDialogue.type === 'image' && currentDialogue.imagePath ? (
+        <ImageViewer dialogue={currentDialogue} />
       ) : (
         <div className={`nes-container is-dark dialogue-text-box${currentDialogue.character ? ' with-title' : ''}`}>
             {currentDialogue.character && <p className="title">{currentDialogue.character}</p>}
             <div className="dialogue-text-scroll">
-              <p>{currentDialogue.text || (currentDialogue.type === 'video' ? '🎬 Video non ancora disponibile.' : '')}</p>
+              <p>{currentDialogue.text || (currentDialogue.type === 'video' ? '🎬 Video non ancora disponibile.' : currentDialogue.type === 'image' ? '📷 Foto non ancora disponibile.' : '')}</p>
             </div>
         </div>
       )}
