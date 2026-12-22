@@ -76,12 +76,12 @@ const GameContainer = ({ onBackToHome, onGameComplete, initialChapter = 0 }) => 
         <div className="character-display-area">
           {currentItem ? (
             <ItemIcon item={currentItem} />
-          ) : (
+          ) : currentDialogue && currentDialogue.character ? (
             <CharacterIcon
               characterName={currentCharacter ? currentCharacter.name : "Personaggio Principale"}
               characterImage={currentCharacter ? currentCharacter.image : null}
             />
-          )}
+          ) : null}
         </div>
 
         <DialogueSystem
