@@ -14,13 +14,23 @@ const AudioPlayer = ({ musicPath, shouldPlay, volume = 0.3 }) => {
 
     audioElement.volume = volume;
 
-    if (shouldPlay) {
-      audioElement.play().catch((error) => {
-        console.log('Autoplay prevented for audio:', error);
-      });
-    } else {
-      audioElement.pause();
-    }
+    // In pausa anche quando la scheda/app passa in background (cambio tab su
+    // desktop, uscita dalla scheda Safari o dalla web app su mobile), non solo
+    // in base a shouldPlay: riprende da sola al ritorno in primo piano, se
+    // shouldPlay è ancora vero.
+    const sync = () => {
+      if (shouldPlay && !document.hidden) {
+        audioElement.play().catch((error) => {
+          console.log('Autoplay prevented for audio:', error);
+        });
+      } else {
+        audioElement.pause();
+      }
+    };
+
+    sync();
+    document.addEventListener('visibilitychange', sync);
+    return () => document.removeEventListener('visibilitychange', sync);
   }, [resolvedPath, shouldPlay, volume]);
 
   if (!resolvedPath) return null;
