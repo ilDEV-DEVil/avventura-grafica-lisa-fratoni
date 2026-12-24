@@ -1,0 +1,54 @@
+.install-guide-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(12px, 4vw, 40px);
+  box-sizing: border-box;
+}
+
+.install-guide-frame {
+  max-width: min(90vw, 420px);
+  max-height: 80vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.install-guide-title {
+  color: #fff;
+  margin: 0;
+}
+
+.install-guide-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.install-guide-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+}
+
+.install-guide-step-image {
+  max-width: 100%;
+  width: 160px;
+  border-radius: 8px;
+}

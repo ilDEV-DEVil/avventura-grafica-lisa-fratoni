@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import BackgroundImage from './BackgroundImage';
 import ShareButton from './ShareButton';
+import InstallPwaGuide from './InstallPwaGuide';
 import gameConfig from '../config/story.json';
 import { features } from '../config/features';
 import './HomePage.css';
@@ -44,6 +45,7 @@ const HomePage = ({ onStartGame, onStartFromChapter }) => {
               </button>
             )}
             <ShareButton />
+            {features.mobileView && <InstallPwaGuide />}
             {gameConfig.landingPageUrl && (
               <a
                 href={gameConfig.landingPageUrl}
